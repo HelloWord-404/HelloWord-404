@@ -1,5 +1,6 @@
 # 💫 About Me:
-I am a systems engineering student -  I am in my seventh semester<br>I have experience in the development of large-scale projects<br>I have worked with the OOP model<br>I have knowledge in the languages ​​of:<br>- python<br>- javascript<br>- Java<br>- html<br>- c++ which is my main language currently.
+I am a systems engineering student -  I am in my seventh semester<br>I have experience in the development of large-scale projects<br>I have worked with the OOP model<br>I have knowledge in the languages ​​of:<br>- python<br>- javascript<br>- Java<br>- html<br>- c++ which is my main language currently.<br>Lately, I've prioritized using technologies like React, improving my JavaScript skills, and intensively learning TypeScript. I'm constantly studying new technologies like Angular and Node.js. Knowledge is limitless; it just requires dedication.
+
 
 
 ## 🌐 Socials:
